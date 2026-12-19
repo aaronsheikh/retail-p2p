@@ -3,9 +3,9 @@ using { cuid, managed } from '@sap/cds/common';
 
 entity Materials : cuid, managed {
     productNumber : String(10) not null @mandatory;
-    description : String(100) not null;
-    unit : String(10) @mandatory;
-    standardPrice : Decimal(9,2);
+    description : String(100) not null @mandatory;
+    unit : String(10) not null @mandatory;
+    standardPrice : Decimal(9,2) not null @mandatory;
 }
 
 entity Vendors : cuid, managed {
