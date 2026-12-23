@@ -1,0 +1,9 @@
+ID,productNumber,description,unit,standardPrice,createdAt,createdBy
+92469c0d-bcc5-4da6-b657-6a24afa82ab0,1000,Milk 2% 4L,EA,3.50,2024-01-15T10:30:00Z,admin
+bb16a21a-e030-4ecb-92d9-c5f933a17e8e,1001,Wonder Bread,CS,2.00,2024-01-15T10:35:00Z,admin
+93edce75-4f67-46d2-984c-293f4aa8e41e,1002,No Name Eggs,DZ,4.00,2024-01-15T10:40:00Z,admin
+73d6d4ef-5bab-477d-98ca-bc9a827ecb80,1003,Cheese Slices 20pk,EA,8.00,2024-01-15T10:45:00Z,admin
+4f21d765-5485-4951-88e6-fadce3d49085,1004,Unsalted Butter 454g,EA,5.00,2024-01-15T10:50:00Z,admin
+da24f697-b579-492c-87dc-88adcd7a2a23,1005,Pepsi 2L,EA,2.50,2024-01-15T10:55:00Z,admin
+ed70c4ac-4065-4574-a8cb-f5c68e79484d,1006,Kraft Singles 500g,EA,6.00,2024-01-15T11:00:00Z,admin
+89de97d1-2508-4c54-a777-41678c3b86b1,1007,PC Chicken Nuggets 1kg,EA,10.00,2024-01-15T11:05:00Z,admin

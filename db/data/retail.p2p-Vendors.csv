@@ -1,0 +1,6 @@
+ID,name,email,city,phone,createdAt,createdBy
+7c1a0d19-2a03-41bc-9810-7b2f64420a8c,Saputo,saputoretail@example.com,Calgary,403-555-1234,2024-01-15T10:30:00Z,admin
+851a58dc-a672-4167-b364-faed09ebc738,Western DC,westDC@example.com,Edmonton,780-555-5678,2024-01-15T10:35:00Z,admin
+6580c058-9379-4148-a6a3-bd108308eaae,Wonder Bread,wonderbreadretail@example.com,Red Deer,403-555-9876,2024-01-15T10:40:00Z,admin
+0186b1a6-28e2-4bb1-ae90-ef7e242e33c8,Pepsi,pepsiretail@example.com,Calgary,403-555-2468,2024-01-15T10:45:00Z,admin
+d0704d89-f080-464a-a0fd-4256274db581,Kraft,kraftretail@example.com,Edmonton,780-555-1357,2024-01-15T10:50:00Z,admin
